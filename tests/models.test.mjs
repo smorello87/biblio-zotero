@@ -37,23 +37,23 @@ test('built-in IDs are used when the catalog is unavailable or has no usable row
     assert.deepEqual(menus.parse, FALLBACK_PARSE);
     assert.deepEqual(menus.vision, FALLBACK_VISION);
   }
-  assert.deepEqual(FALLBACK_PARSE.map(model => model.id), ['deepseek-v4.1-flash-1017', 'gpt-oss-120b', 'gemma-4-26b-a4b-it', 'qwen3-vl-235b-a22b-instruct']);
-  assert.deepEqual(FALLBACK_VISION.map(model => model.id), ['deepseek-v4.1-flash-1017', 'gemma-4-26b-a4b-it', 'qwen3-vl-235b-a22b-instruct']);
+  assert.deepEqual(FALLBACK_PARSE.map(model => model.id), ['deepseek-v4.1-flash-1214', 'gpt-oss-120b', 'gemma-4-26b-a4b-it', 'qwen3-vl-235b-a22b-instruct']);
+  assert.deepEqual(FALLBACK_VISION.map(model => model.id), ['deepseek-v4.1-flash-1214', 'gemma-4-26b-a4b-it', 'qwen3-vl-235b-a22b-instruct']);
 });
 test('the default is the first offered model; a chosen model is kept only while it is offered', () => {
-  assert.equal(chooseModel('', ['deepseek-v4.1-flash-1017', 'gpt-oss-120b']), 'deepseek-v4.1-flash-1017');
+  assert.equal(chooseModel('', ['deepseek-v4.1-flash-1214', 'gpt-oss-120b']), 'deepseek-v4.1-flash-1214');
   assert.equal(chooseModel('gemma-4-26b-a4b-it', ['gpt-oss-120b', 'gemma-4-26b-a4b-it']), 'gemma-4-26b-a4b-it');
   assert.equal(chooseModel('llama-guard-3-8b', ['glm-5.3', 'gpt-oss-120b', 'other']), 'glm-5.3');
   assert.equal(chooseModel('other', ['glm-5.3', 'other']), 'other');
   // The rule follows the catalog order, so a new top recommendation becomes the default with no code change.
-  const reordered = modelMenus({ data: [{ id: 'newer-model', order: 0, recommended: true, status: 'active', capabilities: ['text-generation', 'vision'], context_length: 128000 }, { id: 'deepseek-v4.1-flash-1017', order: 1, recommended: true, status: 'active', capabilities: ['text-generation', 'vision', 'reasoning'], context_length: 1048576 }] });
+  const reordered = modelMenus({ data: [{ id: 'newer-model', order: 0, recommended: true, status: 'active', capabilities: ['text-generation', 'vision'], context_length: 128000 }, { id: 'deepseek-v4.1-flash-1214', order: 1, recommended: true, status: 'active', capabilities: ['text-generation', 'vision', 'reasoning'], context_length: 1048576 }] });
   assert.equal(chooseModel('', reordered.parse.map(model => model.id)), 'newer-model');
 });
-test('the live catalog snapshot of 2026-11-09 yields the documented menus', async () => {
-  const catalog = JSON.parse(await readFile(new URL('./fixtures/catalog-2026-11-09.json', import.meta.url), 'utf8'));
+test('the live catalog snapshot of 2026-12-17 yields the documented menus', async () => {
+  const catalog = JSON.parse(await readFile(new URL('./fixtures/catalog-2026-12-17.json', import.meta.url), 'utf8'));
   const { parse, vision } = modelMenus(catalog);
-  assert.deepEqual(parse.map(model => model.id), ['deepseek-v4.1-flash-1017', 'glm-5.3', 'qwen3.8-27b', 'gpt-oss-120b', 'gemma-4-26b-a4b-it', 'mistral-large-3-675b-instruct']);
-  assert.deepEqual(vision.map(model => model.id), ['deepseek-v4.1-flash-1017', 'qwen3.8-27b', 'gemma-4-26b-a4b-it', 'mistral-large-3-675b-instruct']);
+  assert.deepEqual(parse.map(model => model.id), ['deepseek-v4.1-flash-1214', 'inkling-2-small', 'glm-5.3', 'gemma-4-26b-a4b-it', 'gpt-oss-120b', 'mistral-large-3-675b-instruct']);
+  assert.deepEqual(vision.map(model => model.id), ['deepseek-v4.1-flash-1214', 'inkling-2-small', 'gemma-4-26b-a4b-it', 'mistral-large-3-675b-instruct']);
   // The default rule resolves to the fallback list's first entry, so the page agrees with or without the catalog.
   assert.equal(chooseModel('', parse.map(model => model.id)), FALLBACK_PARSE[0].id);
   assert.equal(chooseModel('', vision.map(model => model.id)), FALLBACK_VISION[0].id);

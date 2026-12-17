@@ -2,15 +2,15 @@
 // Owner decision 2026-11-09: offer only Gateway-recommended rows with the needed capability.
 // Any other Gateway model stays reachable through "Other Gateway model ID".
 // Used when the catalog is unavailable or offers nothing. The first entry is the default then; keep it
-// equal to what the catalog rule below currently picks (checked 2026-11-10).
+// equal to what the catalog rule below currently picks (checked 2026-12-17).
 export const FALLBACK_PARSE = [
-  { id: 'deepseek-v4.1-flash-1017', label: 'DeepSeek V4.1 Flash' },
+  { id: 'deepseek-v4.1-flash-1214', label: 'DeepSeek V4.1 Flash' },
   { id: 'gpt-oss-120b', label: 'GPT OSS 120B' },
   { id: 'gemma-4-26b-a4b-it', label: 'Gemma 4 26B' },
   { id: 'qwen3-vl-235b-a22b-instruct', label: 'Qwen 3 VL 235B · best for scans' }
 ];
 export const FALLBACK_VISION = [
-  { id: 'deepseek-v4.1-flash-1017', label: 'DeepSeek V4.1 Flash' },
+  { id: 'deepseek-v4.1-flash-1214', label: 'DeepSeek V4.1 Flash' },
   { id: 'gemma-4-26b-a4b-it', label: 'Gemma 4 26B' },
   { id: 'qwen3-vl-235b-a22b-instruct', label: 'Qwen 3 VL 235B · best for scans' }
 ];
