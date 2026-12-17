@@ -1,0 +1,2614 @@
+{
+"object": "list",
+"data": [
+{
+"id": "gemma-3-12b-it",
+"object": "model",
+"name": "Gemma 3 12B IT",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 17,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "gemma-3-12b-it",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision",
+"structured-output"
+],
+"context_length": 131072,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.09,
+"output": 0.29,
+"basis": "standard"
+},
+"description": "Open multimodal Gemma instruction model for multilingual text generation and image understanding",
+"model_name": "Gemma 3 12B IT",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/google/gemma-3-12b-it",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/google/gemma-3-12b-it/tree/96b6f1eccf38110c56df3a15bffe176da04bfd80"
+},
+"license": {
+"name": "gemma",
+"url": "https://huggingface.co/google/gemma-3-12b-it/blob/96b6f1eccf38110c56df3a15bffe176da04bfd80/README.md",
+"source_url": "https://huggingface.co/google/gemma-3-12b-it/blob/96b6f1eccf38110c56df3a15bffe176da04bfd80/README.md"
+},
+"architecture": {
+"name": "Gemma3ForConditionalGeneration",
+"source_url": "https://huggingface.co/google/gemma-3-12b-it/blob/96b6f1eccf38110c56df3a15bffe176da04bfd80/config.json"
+},
+"size": {
+"label": "12B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "google/gemma-3-12b-it"
+},
+{
+"id": "gemma-3-27b-it",
+"object": "model",
+"name": "Gemma 3 27B IT",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 18,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "gemma-3-27b-it",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision",
+"structured-output"
+],
+"context_length": 131072,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.23,
+"output": 0.38,
+"basis": "standard"
+},
+"description": "Largest open Gemma 3 instruction model for multilingual text generation and visual understanding",
+"model_name": "Gemma 3 27B IT",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/google/gemma-3-27b-it",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/google/gemma-3-27b-it/tree/005ad3404e59d6023443cb575daa05336842228a"
+},
+"license": {
+"name": "gemma",
+"url": "https://huggingface.co/google/gemma-3-27b-it/blob/005ad3404e59d6023443cb575daa05336842228a/README.md",
+"source_url": "https://huggingface.co/google/gemma-3-27b-it/blob/005ad3404e59d6023443cb575daa05336842228a/README.md"
+},
+"architecture": {
+"name": "Gemma3ForConditionalGeneration",
+"source_url": "https://huggingface.co/google/gemma-3-27b-it/blob/005ad3404e59d6023443cb575daa05336842228a/config.json"
+},
+"size": {
+"label": "27B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "google/gemma-3-27b-it"
+},
+{
+"id": "gemma-3-4b-it",
+"object": "model",
+"name": "Gemma 3 4B IT",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 19,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "gemma-3-4b-it",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision"
+],
+"context_length": 131072,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.04,
+"output": 0.08,
+"basis": "standard"
+},
+"description": "Open multimodal Gemma instruction model for efficient text generation and image understanding",
+"model_name": "Gemma 3 4B IT",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/google/gemma-3-4b-it",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/google/gemma-3-4b-it/tree/093f9f388b31de276ce2de164bdc2081324b9767"
+},
+"license": {
+"name": "gemma",
+"url": "https://huggingface.co/google/gemma-3-4b-it/blob/093f9f388b31de276ce2de164bdc2081324b9767/README.md",
+"source_url": "https://huggingface.co/google/gemma-3-4b-it/blob/093f9f388b31de276ce2de164bdc2081324b9767/README.md"
+},
+"architecture": {
+"name": "Gemma3ForConditionalGeneration",
+"source_url": "https://huggingface.co/google/gemma-3-4b-it/blob/093f9f388b31de276ce2de164bdc2081324b9767/config.json"
+},
+"size": {
+"label": "4B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "google/gemma-3-4b-it"
+},
+{
+"id": "magistral-small-2509",
+"object": "model",
+"name": "Magistral Small 1.2",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 34,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "magistral-small-2509",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 128000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.5,
+"output": 1.5,
+"basis": "standard"
+},
+"description": "Open multimodal reasoning model for transparent analysis of text and images",
+"model_name": "Magistral Small 1.2",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/mistralai/Magistral-Small-2509",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/mistralai/Magistral-Small-2509/tree/a31cc96ab10cf19bc42c628fedf1e359e0853c49"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md",
+"source_url": "https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/README.md"
+},
+"architecture": {
+"name": "Mistral3ForConditionalGeneration",
+"source_url": "https://huggingface.co/mistralai/Magistral-Small-2509/blob/a31cc96ab10cf19bc42c628fedf1e359e0853c49/config.json"
+},
+"size": {
+"label": "24B",
+"basis": "checkpoint",
+"source_url": "https://huggingface.co/api/models/mistralai/Magistral-Small-2509/revision/a31cc96ab10cf19bc42c628fedf1e359e0853c49"
+}
+},
+"model_group": "mistral/magistral-small-2509"
+},
+{
+"id": "voxtral-mini-3b-2507",
+"object": "model",
+"name": "Voxtral Mini 3B 2507",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 55,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "voxtral-mini-3b-2507",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output"
+],
+"context_length": 32768,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.04,
+"output": 0.04,
+"basis": "standard"
+},
+"description": "Open audio-language model for speech transcription, audio understanding, and voice-driven tool use",
+"model_name": "Voxtral Mini 3B 2507",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/tree/3060fe34b35ba5d44202ce9ff3c097642914f8f3"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/blob/3060fe34b35ba5d44202ce9ff3c097642914f8f3/README.md",
+"source_url": "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/blob/3060fe34b35ba5d44202ce9ff3c097642914f8f3/README.md"
+},
+"architecture": {
+"name": "VoxtralForConditionalGeneration",
+"source_url": "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/blob/3060fe34b35ba5d44202ce9ff3c097642914f8f3/config.json"
+},
+"size": {
+"label": "3B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "mistral/voxtral-mini-3b-2507"
+},
+{
+"id": "voxtral-small-24b-2507",
+"object": "model",
+"name": "Voxtral Small 24B 2507",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 56,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "voxtral-small-24b-2507",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output"
+],
+"context_length": 32768,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.1,
+"output": 0.3,
+"basis": "standard"
+},
+"description": "Open audio-language model for speech transcription, audio understanding, and voice-driven tool use",
+"model_name": "Voxtral Small 24B 2507",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/mistralai/Voxtral-Small-24B-2507",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/tree/da5b42409f279fdd92febee0511a6c32828569c1"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/blob/da5b42409f279fdd92febee0511a6c32828569c1/README.md",
+"source_url": "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/blob/da5b42409f279fdd92febee0511a6c32828569c1/README.md"
+},
+"architecture": {
+"name": "VoxtralForConditionalGeneration",
+"source_url": "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/blob/da5b42409f279fdd92febee0511a6c32828569c1/config.json"
+},
+"size": {
+"label": "24B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "mistral/voxtral-small-24b-2507"
+},
+{
+"id": "kimi-k2.5",
+"object": "model",
+"name": "Kimi K2.5",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 28,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "kimi-k2.5",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 262144,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.6,
+"output": 3,
+"basis": "standard"
+},
+"description": "Earlier Kimi frontier model for long-context agents, coding, and multimodal work",
+"model_name": "Kimi K2.5",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/moonshotai/Kimi-K2.5",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/moonshotai/Kimi-K2.5/tree/94b44e57fb4797fde1c1872bed70aef3c93a07f6"
+},
+"license": {
+"name": "modified-mit",
+"url": "https://huggingface.co/moonshotai/Kimi-K2.5/blob/94b44e57fb4797fde1c1872bed70aef3c93a07f6/LICENSE",
+"source_url": "https://huggingface.co/moonshotai/Kimi-K2.5/blob/94b44e57fb4797fde1c1872bed70aef3c93a07f6/README.md"
+},
+"architecture": {
+"name": "KimiK25ForConditionalGeneration",
+"source_url": "https://huggingface.co/moonshotai/Kimi-K2.5/blob/94b44e57fb4797fde1c1872bed70aef3c93a07f6/config.json"
+},
+"size": {
+"label": "1T",
+"basis": "advertised",
+"source_url": "https://huggingface.co/moonshotai/Kimi-K2.5/blob/94b44e57fb4797fde1c1872bed70aef3c93a07f6/README.md"
+}
+},
+"model_group": "moonshotai/kimi-k2.5"
+},
+{
+"id": "gpt-oss-120b",
+"object": "model",
+"name": "gpt-oss-120b",
+"task": "Text Generation",
+"recommended": true,
+"tier": "recommended",
+"order": 5,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "gpt-oss-120b",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"reasoning",
+"structured-output"
+],
+"context_length": 131072,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.15,
+"output": 0.6,
+"basis": "standard"
+},
+"description": "Open GPT reasoning model for self-hosted agents and controllable deployments",
+"model_name": "gpt-oss-120b",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/openai/gpt-oss-120b",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/openai/gpt-oss-120b/tree/b5c939de8f754692c1647ca79fbf85e8c1e70f8a"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/openai/gpt-oss-120b/blob/b5c939de8f754692c1647ca79fbf85e8c1e70f8a/LICENSE",
+"source_url": "https://huggingface.co/openai/gpt-oss-120b/blob/b5c939de8f754692c1647ca79fbf85e8c1e70f8a/README.md"
+},
+"architecture": {
+"name": "GptOssForCausalLM",
+"source_url": "https://huggingface.co/openai/gpt-oss-120b/blob/b5c939de8f754692c1647ca79fbf85e8c1e70f8a/config.json"
+},
+"size": {
+"label": "120B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "openai/gpt-oss-120b"
+},
+{
+"id": "gpt-oss-20b",
+"object": "model",
+"name": "gpt-oss-20b",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 24,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "gpt-oss-20b",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"reasoning",
+"structured-output"
+],
+"context_length": 131072,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.07,
+"output": 0.3,
+"basis": "standard"
+},
+"description": "Open GPT reasoning model for self-hosted agents and controllable deployments",
+"model_name": "gpt-oss-20b",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/openai/gpt-oss-20b",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83917806bbde320786a8fb61efebee/LICENSE",
+"source_url": "https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83917806bbde320786a8fb61efebee/README.md"
+},
+"architecture": {
+"name": "GptOssForCausalLM",
+"source_url": "https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83917806bbde320786a8fb61efebee/config.json"
+},
+"size": {
+"label": "20B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "openai/gpt-oss-20b"
+},
+{
+"id": "gpt-oss-safeguard-120b",
+"object": "model",
+"name": "GPT OSS Safeguard 120B",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 25,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "gpt-oss-safeguard-120b",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 128000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.15,
+"output": 0.6,
+"basis": "standard"
+},
+"description": "Safety model for policy screening, moderation, and risk-aware routing workflows",
+"model_name": "GPT OSS Safeguard 120B",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/openai/gpt-oss-safeguard-120b",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/openai/gpt-oss-safeguard-120b/tree/3c7391182603991a904031244e7822488c67796d"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/openai/gpt-oss-safeguard-120b/blob/3c7391182603991a904031244e7822488c67796d/LICENSE",
+"source_url": "https://huggingface.co/openai/gpt-oss-safeguard-120b/blob/3c7391182603991a904031244e7822488c67796d/README.md"
+},
+"architecture": {
+"name": "GptOssForCausalLM",
+"source_url": "https://huggingface.co/openai/gpt-oss-safeguard-120b/blob/3c7391182603991a904031244e7822488c67796d/config.json"
+},
+"size": {
+"label": "120B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "openai/gpt-oss-safeguard-120b"
+},
+{
+"id": "gpt-oss-safeguard-20b",
+"object": "model",
+"name": "GPT OSS Safeguard 20B",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 26,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "gpt-oss-safeguard-20b",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 128000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.07,
+"output": 0.2,
+"basis": "standard"
+},
+"description": "Safety model for policy screening, moderation, and risk-aware routing workflows",
+"model_name": "GPT OSS Safeguard 20B",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/openai/gpt-oss-safeguard-20b",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/openai/gpt-oss-safeguard-20b/tree/8a11e17b25c973a24099d4016bf2e17dd7ec1574"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/openai/gpt-oss-safeguard-20b/blob/8a11e17b25c973a24099d4016bf2e17dd7ec1574/LICENSE",
+"source_url": "https://huggingface.co/openai/gpt-oss-safeguard-20b/blob/8a11e17b25c973a24099d4016bf2e17dd7ec1574/README.md"
+},
+"architecture": {
+"name": "GptOssForCausalLM",
+"source_url": "https://huggingface.co/openai/gpt-oss-safeguard-20b/blob/8a11e17b25c973a24099d4016bf2e17dd7ec1574/config.json"
+},
+"size": {
+"label": "20B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "openai/gpt-oss-safeguard-20b"
+},
+{
+"id": "qwen3-coder-next",
+"object": "model",
+"name": "Qwen3 Coder Next",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 50,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "qwen3-coder-next",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output"
+],
+"context_length": 262144,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.5,
+"output": 1.2,
+"basis": "standard"
+},
+"description": "Open-weight Qwen coding model for agents, repository edits, and multi-turn tool use",
+"model_name": "Qwen3 Coder Next",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/Qwen/Qwen3-Coder-Next",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/Qwen/Qwen3-Coder-Next/tree/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/main/LICENSE",
+"source_url": "https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/README.md"
+},
+"architecture": {
+"name": "Qwen3NextForCausalLM",
+"source_url": "https://huggingface.co/Qwen/Qwen3-Coder-Next/blob/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb/config.json"
+},
+"size": {
+"label": "79.7B",
+"basis": "checkpoint",
+"source_url": "https://huggingface.co/api/models/Qwen/Qwen3-Coder-Next/revision/a7fbcb5c0e12d62a448eaa0e260346bf5dcc0feb"
+}
+},
+"model_group": "alibaba/qwen3-coder-next"
+},
+{
+"id": "glm-4.7",
+"object": "model",
+"name": "GLM-4.7",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 21,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "glm-4.7",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 202752,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.6,
+"output": 2.2,
+"basis": "standard"
+},
+"description": "Mature GLM model for dependable coding, reasoning, and structured agent tasks",
+"model_name": "GLM-4.7",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/zai-org/GLM-4.7",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/zai-org/GLM-4.7/tree/602d01efcdd332c5238ca4bcede555defbe83eb7"
+},
+"license": {
+"name": "mit",
+"url": "https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md",
+"source_url": "https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/README.md"
+},
+"architecture": {
+"name": "Glm4MoeForCausalLM",
+"source_url": "https://huggingface.co/zai-org/GLM-4.7/blob/602d01efcdd332c5238ca4bcede555defbe83eb7/config.json"
+},
+"size": {
+"label": "358B",
+"basis": "checkpoint",
+"source_url": "https://huggingface.co/api/models/zai-org/GLM-4.7/revision/602d01efcdd332c5238ca4bcede555defbe83eb7"
+}
+},
+"model_group": "zhipuai/glm-4.7"
+},
+{
+"id": "glm-4.7-flash",
+"object": "model",
+"name": "GLM-4.7-Flash",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 22,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "glm-4.7-flash",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 202752,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.07,
+"output": 0.4,
+"basis": "standard"
+},
+"description": "Budget GLM lane for fast coding help, routing, and everyday automation",
+"model_name": "GLM-4.7-Flash",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/zai-org/GLM-4.7-Flash",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/zai-org/GLM-4.7-Flash/tree/7dd20894a642a0aa287e9827cb1a1f7f91386b67"
+},
+"license": {
+"name": "mit",
+"url": "https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md",
+"source_url": "https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/README.md"
+},
+"architecture": {
+"name": "Glm4MoeLiteForCausalLM",
+"source_url": "https://huggingface.co/zai-org/GLM-4.7-Flash/blob/7dd20894a642a0aa287e9827cb1a1f7f91386b67/config.json"
+},
+"size": {
+"label": "31.2B",
+"basis": "checkpoint",
+"source_url": "https://huggingface.co/api/models/zai-org/GLM-4.7-Flash/revision/7dd20894a642a0aa287e9827cb1a1f7f91386b67"
+}
+},
+"model_group": "zhipuai/glm-4.7-flash"
+},
+{
+"id": "glm-5",
+"object": "model",
+"name": "GLM-5",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 23,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "glm-5",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 202752,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 1,
+"output": 3.2,
+"basis": "standard"
+},
+"description": "General GLM flagship for coding, analysis, and tool-heavy engineering workflows",
+"model_name": "GLM-5",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/zai-org/GLM-5",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/zai-org/GLM-5/tree/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2"
+},
+"license": {
+"name": "mit",
+"url": "https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md",
+"source_url": "https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/README.md"
+},
+"architecture": {
+"name": "GlmMoeDsaForCausalLM",
+"source_url": "https://huggingface.co/zai-org/GLM-5/blob/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2/config.json"
+},
+"size": {
+"label": "754B",
+"basis": "checkpoint",
+"source_url": "https://huggingface.co/api/models/zai-org/GLM-5/revision/c183ef8c61faee82855eca1ed9bb3a9a7ce3b0b2"
+}
+},
+"model_group": "zhipuai/glm-5"
+},
+{
+"id": "ergo-1.0",
+"object": "model",
+"name": "Ergo 1.0",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 15,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-runtime",
+"upstream_model": "ergo-1.0",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 1048576,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 1.1,
+"output": 3.3,
+"basis": "standard"
+},
+"description": "Open-weights agentic reasoning model for software engineering and long-running professional work",
+"model_name": "Ergo 1.0",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/Amazon-FMR/Ergo",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/Amazon-FMR/Ergo/tree/6c3135eb42c8ef2ae46eb693e1a503f57432ff26"
+},
+"license": {
+"name": "amazon-ergo-open-weight-license",
+"url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md",
+"source_url": "https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/README.md"
+},
+"architecture": {
+"name": "ErgoForCausalLM",
+"source_url": "https://huggingface.co/Amazon-FMR/Ergo/blob/6c3135eb42c8ef2ae46eb693e1a503f57432ff26/config.json"
+}
+},
+"model_group": "amazon/ergo-1.0"
+},
+{
+"id": "kimi-k3",
+"object": "model",
+"name": "Kimi K3",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 29,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-runtime",
+"upstream_model": "kimi-k3",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 1048576,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 3.3,
+"output": 16.5,
+"basis": "standard"
+},
+"description": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
+"model_name": "Kimi K3",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/moonshotai/Kimi-K3",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/moonshotai/Kimi-K3/tree/0352df43ab9ad7b90c37b473adbcdda2d4a7a66b"
+},
+"license": {
+"name": "kimi-k3",
+"url": "https://huggingface.co/moonshotai/Kimi-K3/blob/0352df43ab9ad7b90c37b473adbcdda2d4a7a66b/LICENSE",
+"source_url": "https://huggingface.co/moonshotai/Kimi-K3/blob/0352df43ab9ad7b90c37b473adbcdda2d4a7a66b/README.md"
+},
+"architecture": {
+"name": "KimiK3ForConditionalGeneration",
+"source_url": "https://huggingface.co/moonshotai/Kimi-K3/blob/0352df43ab9ad7b90c37b473adbcdda2d4a7a66b/config.json"
+}
+},
+"model_group": "moonshotai/kimi-k3"
+},
+{
+"id": "glm-5.3",
+"object": "model",
+"name": "Glm 5.3",
+"task": "Text Generation",
+"recommended": true,
+"tier": "recommended",
+"order": 3,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "glm-5.3",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"reasoning"
+],
+"context_length": 1048576,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 1.4,
+"output": 4.4,
+"basis": "standard"
+},
+"description": "GLM-5.3 is Z.ai's flagship agentic coding model, pairing a 1M-token context window with reasoning, function calling, and structured outputs to power multi-step, tool-driven development workflows.",
+"model_name": "Glm 5.3",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/zai-org/GLM-5.3",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/zai-org/GLM-5.3/tree/ba32f8c19c8738e2c57c71798c601d477a7bf844"
+},
+"license": {
+"name": "glm-5.3",
+"url": "https://huggingface.co/zai-org/GLM-5.3/blob/ba32f8c19c8738e2c57c71798c601d477a7bf844/LICENSE",
+"source_url": "https://huggingface.co/zai-org/GLM-5.3/blob/ba32f8c19c8738e2c57c71798c601d477a7bf844/README.md"
+},
+"architecture": {
+"name": "GlmMoeDsaForCausalLM",
+"source_url": "https://huggingface.co/zai-org/GLM-5.3/blob/ba32f8c19c8738e2c57c71798c601d477a7bf844/config.json"
+}
+},
+"model_group": "zhipuai/glm-5.3"
+},
+{
+"id": "gemma-sea-lion-v4-27b-it",
+"object": "model",
+"name": "Gemma Sea Lion V4 27B It",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 20,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "gemma-sea-lion-v4-27b-it",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation"
+],
+"context_length": 128000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.351,
+"output": 0.555,
+"basis": "standard"
+},
+"description": "SEA-LION stands for Southeast Asian Languages In One Network, which is a collection of Large Language Models (LLMs) which have been pretrained and instruct-tuned for the Southeast Asia (SEA) region.",
+"model_name": "Gemma Sea Lion V4 27B It",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/aisingapore/Gemma-SEA-LION-v4-27B-IT",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/aisingapore/Gemma-SEA-LION-v4-27B-IT/tree/81dcc29c47397035880e427b9bf9996254788f54"
+},
+"license": {
+"name": "mit",
+"url": "https://huggingface.co/aisingapore/Gemma-SEA-LION-v4-27B-IT/blob/81dcc29c47397035880e427b9bf9996254788f54/LICENSE",
+"source_url": "https://huggingface.co/aisingapore/Gemma-SEA-LION-v4-27B-IT/blob/81dcc29c47397035880e427b9bf9996254788f54/README.md"
+},
+"architecture": {
+"name": "Gemma3ForConditionalGeneration",
+"source_url": "https://huggingface.co/aisingapore/Gemma-SEA-LION-v4-27B-IT/blob/81dcc29c47397035880e427b9bf9996254788f54/config.json"
+},
+"size": {
+"label": "27B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "aisingapore/gemma-sea-lion-v4-27b-it"
+},
+{
+"id": "bge-base-en-v1.5",
+"object": "model",
+"name": "BGE Base EN v1.5",
+"task": "Text Embeddings",
+"recommended": false,
+"tier": "advanced",
+"order": 9,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "bge-base-en-v1.5",
+"pricing_known": "catalog",
+"streaming": false,
+"sunset": null,
+"capabilities": [
+"text-embedding"
+],
+"context_length": 512,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.0666,
+"output": 0,
+"basis": "standard"
+},
+"description": "BAAI general embedding (Base) model that transforms any given text into a 768-dimensional vector",
+"model_name": "BGE Base EN v1.5",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/BAAI/bge-base-en-v1.5",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/BAAI/bge-base-en-v1.5/tree/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a"
+},
+"license": {
+"name": "mit",
+"url": "https://huggingface.co/BAAI/bge-base-en-v1.5/blob/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/README.md",
+"source_url": "https://huggingface.co/BAAI/bge-base-en-v1.5/blob/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/README.md"
+},
+"architecture": {
+"name": "BertModel",
+"source_url": "https://huggingface.co/BAAI/bge-base-en-v1.5/blob/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/config.json"
+}
+},
+"model_group": "baai/bge-base-en-v1.5"
+},
+{
+"id": "bge-large-en-v1.5",
+"object": "model",
+"name": "BGE Large EN v1.5",
+"task": "Text Embeddings",
+"recommended": false,
+"tier": "advanced",
+"order": 10,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "bge-large-en-v1.5",
+"pricing_known": "catalog",
+"streaming": false,
+"sunset": null,
+"capabilities": [
+"text-embedding"
+],
+"context_length": 512,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.204,
+"output": 0,
+"basis": "standard"
+},
+"description": "BAAI general embedding (Large) model that transforms any given text into a 1024-dimensional vector",
+"model_name": "BGE Large EN v1.5",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/BAAI/bge-large-en-v1.5",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/BAAI/bge-large-en-v1.5/tree/d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+},
+"license": {
+"name": "mit",
+"url": "https://huggingface.co/BAAI/bge-large-en-v1.5/blob/d4aa6901d3a41ba39fb536a557fa166f842b0e09/README.md",
+"source_url": "https://huggingface.co/BAAI/bge-large-en-v1.5/blob/d4aa6901d3a41ba39fb536a557fa166f842b0e09/README.md"
+},
+"architecture": {
+"name": "BertModel",
+"source_url": "https://huggingface.co/BAAI/bge-large-en-v1.5/blob/d4aa6901d3a41ba39fb536a557fa166f842b0e09/config.json"
+}
+},
+"model_group": "baai/bge-large-en-v1.5"
+},
+{
+"id": "bge-m3",
+"object": "model",
+"name": "BGE M3",
+"task": "Text Embeddings",
+"recommended": false,
+"tier": "advanced",
+"order": 11,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "bge-m3",
+"pricing_known": "catalog",
+"streaming": false,
+"sunset": null,
+"capabilities": [
+"text-embedding"
+],
+"context_length": null,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.0118,
+"output": 0,
+"basis": "standard"
+},
+"description": "Multi-Functionality, Multi-Linguality, and Multi-Granularity embeddings model.",
+"model_name": "BGE M3",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/BAAI/bge-m3",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/BAAI/bge-m3/tree/5617a9f61b028005a4858fdac845db406aefb181"
+},
+"license": {
+"name": "mit",
+"url": "https://huggingface.co/BAAI/bge-m3/blob/5617a9f61b028005a4858fdac845db406aefb181/README.md",
+"source_url": "https://huggingface.co/BAAI/bge-m3/blob/5617a9f61b028005a4858fdac845db406aefb181/README.md"
+},
+"architecture": {
+"name": "XLMRobertaModel",
+"source_url": "https://huggingface.co/BAAI/bge-m3/blob/5617a9f61b028005a4858fdac845db406aefb181/config.json"
+}
+},
+"model_group": "baai/bge-m3"
+},
+{
+"id": "bge-small-en-v1.5",
+"object": "model",
+"name": "BGE Small EN v1.5",
+"task": "Text Embeddings",
+"recommended": false,
+"tier": "advanced",
+"order": 12,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "bge-small-en-v1.5",
+"pricing_known": "catalog",
+"streaming": false,
+"sunset": null,
+"capabilities": [
+"text-embedding"
+],
+"context_length": 512,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.0202,
+"output": 0,
+"basis": "standard"
+},
+"description": "BAAI general embedding (Small) model that transforms any given text into a 384-dimensional vector",
+"model_name": "BGE Small EN v1.5",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/BAAI/bge-small-en-v1.5",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a"
+},
+"license": {
+"name": "mit",
+"url": "https://huggingface.co/BAAI/bge-small-en-v1.5/blob/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/README.md",
+"source_url": "https://huggingface.co/BAAI/bge-small-en-v1.5/blob/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/README.md"
+},
+"architecture": {
+"name": "BertModel",
+"source_url": "https://huggingface.co/BAAI/bge-small-en-v1.5/blob/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a/config.json"
+}
+},
+"model_group": "baai/bge-small-en-v1.5"
+},
+{
+"id": "flux-1-schnell",
+"object": "model",
+"name": "FLUX.1 [schnell]",
+"task": "Text-to-Image",
+"recommended": false,
+"tier": "advanced",
+"order": 16,
+"status": "active",
+"modality": "image",
+"provider": "workers-ai",
+"upstream_model": "flux-1-schnell",
+"pricing_known": "catalog",
+"streaming": false,
+"sunset": null,
+"capabilities": [
+"text-to-image"
+],
+"context_length": null,
+"registry_url": null,
+"description": "FLUX.1 [schnell] is a 12 billion parameter rectified flow transformer capable of generating images from text descriptions.",
+"model_name": "FLUX.1 [schnell]",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell/tree/169573f54945f633efbe126a40a5676b4228363c"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell/blob/169573f54945f633efbe126a40a5676b4228363c/README.md",
+"source_url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell/blob/169573f54945f633efbe126a40a5676b4228363c/README.md"
+},
+"size": {
+"label": "11.9B",
+"basis": "checkpoint",
+"source_url": "https://huggingface.co/api/models/black-forest-labs/FLUX.1-schnell/revision/169573f54945f633efbe126a40a5676b4228363c"
+}
+},
+"model_group": "black-forest-labs/flux-1-schnell"
+},
+{
+"id": "phonellm-mini-alpha-2",
+"object": "model",
+"name": "PhoneLLM Mini Alpha 2",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 47,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "phonellm-mini-alpha-2",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling"
+],
+"context_length": 262140,
+"registry_url": null,
+"description": "PhoneLLM is an open model tuned for voice agents. The model is based on Nemotron Nano 30B base capabilities and excels at typical voice agent tasks with thinking disabled.",
+"model_name": "PhoneLLM Mini Alpha 2",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"weights": {
+"available": true,
+"source_url": "https://github.com/anomalyco/models.dev/blob/ff1633ec55c3fc5af0c1bc61625488b875e73ab5/models/pipecat-ai/phonellm-mini-alpha-2.toml"
+},
+"license": {
+"name": "BSD-2-Clause",
+"url": "https://github.com/anomalyco/models.dev/blob/ff1633ec55c3fc5af0c1bc61625488b875e73ab5/models/pipecat-ai/phonellm-mini-alpha-2.toml",
+"source_url": "https://github.com/anomalyco/models.dev/blob/ff1633ec55c3fc5af0c1bc61625488b875e73ab5/models/pipecat-ai/phonellm-mini-alpha-2.toml"
+}
+},
+"model_group": "pipecat-ai/phonellm-mini-alpha-2"
+},
+{
+"id": "deepseek-v4.1-flash-1017",
+"object": "model",
+"name": "DeepSeek V4.1 Flash 1017",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 13,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "deepseek-v4.1-flash-1017",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"reasoning",
+"vision"
+],
+"context_length": 1048576,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.3,
+"output": 1.2,
+"basis": "standard"
+},
+"description": "We introduce DeepSeek-V4.1-Flash, a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters and support for contexts of up to one million tokens. The model natively processes images and text, and generates text autoregressively.",
+"model_name": "DeepSeek V4.1 Flash 1017",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/tree/08c8657f02291e11b6f6b63e0e16014f8e748518"
+},
+"license": {
+"name": "mit",
+"url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/08c8657f02291e11b6f6b63e0e16014f8e748518/LICENSE",
+"source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/08c8657f02291e11b6f6b63e0e16014f8e748518/README.md"
+},
+"architecture": {
+"name": "DeepseekV41ForCausalLM",
+"source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017/blob/08c8657f02291e11b6f6b63e0e16014f8e748518/config.json"
+}
+},
+"model_group": "deepseek/deepseek-v4.1-flash-1017"
+},
+{
+"id": "deepseek-v4.1-flash-1214",
+"object": "model",
+"name": "DeepSeek V4.1 Flash 1214",
+"task": "Text Generation",
+"recommended": true,
+"tier": "recommended",
+"order": 1,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "deepseek-v4.1-flash-1214",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"reasoning",
+"vision"
+],
+"context_length": 1048576,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.3,
+"output": 1.2,
+"basis": "standard"
+},
+"description": "We introduce DeepSeek-V4.1-Flash, a multimodal Mixture-of-Experts (MoE) model with 552B backbone parameters and support for contexts of up to one million tokens. The model natively processes images and text, and generates text autoregressively.",
+"model_name": "DeepSeek V4.1 Flash 1214",
+"model_group": "deepseek/deepseek-v4.1-flash-1214"
+},
+{
+"id": "gemma-4-26b-a4b-it",
+"object": "model",
+"name": "Gemma 4 26B A4B IT",
+"task": "Text Generation",
+"recommended": true,
+"tier": "recommended",
+"order": 4,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "gemma-4-26b-a4b-it",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"reasoning",
+"vision"
+],
+"context_length": 256000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.1,
+"output": 0.3,
+"basis": "standard"
+},
+"description": "Gemma 4 is Google's most intelligent family of open models, built from Gemini 3 research to maximize intelligence-per-parameter.",
+"model_name": "Gemma 4 26B A4B IT",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/google/gemma-4-26B-A4B-it",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/google/gemma-4-26B-A4B-it/tree/4d7ae4984b7db7de8f8457170b3f1a419ee76d52"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://ai.google.dev/gemma/docs/gemma_4_license",
+"source_url": "https://huggingface.co/google/gemma-4-26B-A4B-it/blob/4d7ae4984b7db7de8f8457170b3f1a419ee76d52/README.md"
+},
+"architecture": {
+"name": "Gemma4ForConditionalGeneration",
+"source_url": "https://huggingface.co/google/gemma-4-26B-A4B-it/blob/4d7ae4984b7db7de8f8457170b3f1a419ee76d52/config.json"
+},
+"size": {
+"label": "26B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "google/gemma-4-26b-a4b-it"
+},
+{
+"id": "llama-3.2-11b-vision-instruct",
+"object": "model",
+"name": "Llama 3.2 11B Vision Instruct",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 30,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "llama-3.2-11b-vision-instruct",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision"
+],
+"context_length": 128000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.0485,
+"output": 0.676,
+"basis": "standard"
+},
+"description": "The Llama 3.2-Vision instruction-tuned models are optimized for visual recognition, image reasoning, captioning, and answering general questions about an image.",
+"model_name": "Llama 3.2 11B Vision Instruct",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct/tree/9eb2daaa8597bf192a8b0e73f848f3a102794df5"
+},
+"license": {
+"name": "llama3.2",
+"url": "https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct/blob/9eb2daaa8597bf192a8b0e73f848f3a102794df5/LICENSE.txt",
+"source_url": "https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct/blob/9eb2daaa8597bf192a8b0e73f848f3a102794df5/README.md"
+},
+"architecture": {
+"name": "MllamaForConditionalGeneration",
+"source_url": "https://huggingface.co/meta-llama/Llama-3.2-11B-Vision-Instruct/blob/9eb2daaa8597bf192a8b0e73f848f3a102794df5/config.json"
+},
+"size": {
+"label": "11B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "meta/llama-3.2-11b-vision-instruct"
+},
+{
+"id": "llama-guard-3-8b",
+"object": "model",
+"name": "Llama Guard 3 8B",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 33,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "llama-guard-3-8b",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation"
+],
+"context_length": 131072,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.484,
+"output": 0.03,
+"basis": "standard"
+},
+"description": "Llama Guard 3 is a Llama-3.1-8B pretrained model, fine-tuned for content safety classification. Similar to previous versions, it can be used to classify content in both LLM inputs (prompt classification) and in LLM responses (response classification). It acts as an LLM – it generates text in its output that indicates whether a given prompt or response is safe or unsafe, and if unsafe, it also lists the content categories violated.",
+"model_name": "Llama Guard 3 8B",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/meta-llama/Llama-Guard-3-8B",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/meta-llama/Llama-Guard-3-8B/tree/7327bd9f6efbbe6101dc6cc4736302b3cbb6e425"
+},
+"license": {
+"name": "llama3.1",
+"url": "https://huggingface.co/meta-llama/Llama-Guard-3-8B/blob/7327bd9f6efbbe6101dc6cc4736302b3cbb6e425/LICENSE",
+"source_url": "https://huggingface.co/meta-llama/Llama-Guard-3-8B/blob/7327bd9f6efbbe6101dc6cc4736302b3cbb6e425/README.md"
+},
+"architecture": {
+"name": "LlamaForCausalLM",
+"source_url": "https://huggingface.co/meta-llama/Llama-Guard-3-8B/blob/7327bd9f6efbbe6101dc6cc4736302b3cbb6e425/config.json"
+},
+"size": {
+"label": "8B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "meta/llama-guard-3-8b"
+},
+{
+"id": "whisper-large-v3-turbo",
+"object": "model",
+"name": "Whisper Large v3 Turbo",
+"task": "Automatic Speech Recognition",
+"recommended": true,
+"tier": "recommended",
+"order": 7,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "whisper-large-v3-turbo",
+"pricing_known": "catalog",
+"streaming": false,
+"sunset": null,
+"capabilities": [
+"automatic-speech-recognition"
+],
+"context_length": null,
+"registry_url": null,
+"unit_prices": [
+{
+"currency": "USD",
+"price": 0.000513,
+"unit": "audio minute"
+}
+],
+"description": "Whisper is a pre-trained model for automatic speech recognition (ASR) and speech translation.",
+"model_name": "Whisper Large v3 Turbo",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/openai/whisper-large-v3-turbo",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/openai/whisper-large-v3-turbo/tree/41f01f3fe87f28c78e2fbf8b568835947dd65ed9"
+},
+"license": {
+"name": "mit",
+"url": "https://huggingface.co/openai/whisper-large-v3-turbo/blob/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/README.md",
+"source_url": "https://huggingface.co/openai/whisper-large-v3-turbo/blob/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/README.md"
+},
+"architecture": {
+"name": "WhisperForConditionalGeneration",
+"source_url": "https://huggingface.co/openai/whisper-large-v3-turbo/blob/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/config.json"
+},
+"size": {
+"label": "0.809B",
+"basis": "checkpoint",
+"source_url": "https://huggingface.co/api/models/openai/whisper-large-v3-turbo/revision/41f01f3fe87f28c78e2fbf8b568835947dd65ed9"
+}
+},
+"model_group": "openai/whisper-large-v3-turbo"
+},
+{
+"id": "plamo-embedding-1b",
+"object": "model",
+"name": "PLaMo Embedding 1B",
+"task": "Text Embeddings",
+"recommended": false,
+"tier": "advanced",
+"order": 48,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "plamo-embedding-1b",
+"pricing_known": "catalog",
+"streaming": false,
+"sunset": null,
+"capabilities": [
+"text-embedding"
+],
+"context_length": null,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.0186,
+"output": 0,
+"basis": "standard"
+},
+"model_name": "PLaMo Embedding 1B",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/pfnet/plamo-embedding-1b",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/pfnet/plamo-embedding-1b/tree/51507f82e5884f7a9f2306038cfd4104b56748de"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/pfnet/plamo-embedding-1b/blob/51507f82e5884f7a9f2306038cfd4104b56748de/LICENSE.txt",
+"source_url": "https://huggingface.co/pfnet/plamo-embedding-1b/blob/51507f82e5884f7a9f2306038cfd4104b56748de/README.md"
+},
+"architecture": {
+"name": "PlamoBiModel",
+"source_url": "https://huggingface.co/pfnet/plamo-embedding-1b/blob/51507f82e5884f7a9f2306038cfd4104b56748de/config.json"
+},
+"size": {
+"label": "1B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "pfnet/plamo-embedding-1b"
+},
+{
+"id": "qwen2.5-coder-32b-instruct",
+"object": "model",
+"name": "Qwen2.5 Coder 32B Instruct",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 49,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "qwen2.5-coder-32b-instruct",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation"
+],
+"context_length": 32768,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.66,
+"output": 1,
+"basis": "standard"
+},
+"description": "Qwen2.5-Coder is the latest series of Code-Specific Qwen large language models (formerly known as CodeQwen). As of now, Qwen2.5-Coder has covered six mainstream model sizes, 0.5, 1.5, 3, 7, 14, 32 billion parameters, to meet the needs of different developers. Qwen2.5-Coder brings the following improvements upon CodeQwen1.5:",
+"model_name": "Qwen2.5 Coder 32B Instruct",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct/tree/381fc969f78efac66bc87ff7ddeadb7e73c218a7"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct/blob/main/LICENSE",
+"source_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct/blob/381fc969f78efac66bc87ff7ddeadb7e73c218a7/README.md"
+},
+"architecture": {
+"name": "Qwen2ForCausalLM",
+"source_url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct/blob/381fc969f78efac66bc87ff7ddeadb7e73c218a7/config.json"
+},
+"size": {
+"label": "32B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "alibaba/qwen2.5-coder-32b-instruct"
+},
+{
+"id": "qwen3-embedding-0.6b",
+"object": "model",
+"name": "Qwen3 Embedding 0.6B",
+"task": "Text Embeddings",
+"recommended": false,
+"tier": "advanced",
+"order": 51,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "qwen3-embedding-0.6b",
+"pricing_known": "catalog",
+"streaming": false,
+"sunset": null,
+"capabilities": [
+"text-embedding"
+],
+"context_length": null,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.0118,
+"output": 0,
+"basis": "standard"
+},
+"description": "The Qwen3 Embedding model series is the latest proprietary model of the Qwen family, specifically designed for text embedding and ranking tasks.",
+"model_name": "Qwen3 Embedding 0.6B",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/tree/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/blob/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/README.md",
+"source_url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/blob/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/README.md"
+},
+"architecture": {
+"name": "Qwen3ForCausalLM",
+"source_url": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/blob/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/config.json"
+},
+"size": {
+"label": "0.6B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "alibaba/qwen3-embedding-0.6b"
+},
+{
+"id": "qwen3.8-27b",
+"object": "model",
+"name": "Qwen3.8 27B",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 53,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "qwen3.8-27b",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"reasoning",
+"vision"
+],
+"context_length": 262144,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.45,
+"output": 3.2,
+"basis": "standard"
+},
+"description": "Qwen 3.8 27B is a 27-billion-parameter instruction-tuned language model from Alibaba's Qwen family, designed for vision, efficient general-purpose text generation and agentic workloads.",
+"model_name": "Qwen3.8 27B",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"model_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+"weights": {
+"available": true,
+"source_url": "https://huggingface.co/Qwen/Qwen3.8-27B/tree/37561816e66b5b9153b1b64c10968c18c1e6f4a0"
+},
+"license": {
+"name": "apache-2.0",
+"url": "https://huggingface.co/Qwen/Qwen3.8-27B/blob/37561816e66b5b9153b1b64c10968c18c1e6f4a0/LICENSE",
+"source_url": "https://huggingface.co/Qwen/Qwen3.8-27B/blob/37561816e66b5b9153b1b64c10968c18c1e6f4a0/README.md"
+},
+"architecture": {
+"name": "Qwen3_5ForConditionalGeneration",
+"source_url": "https://huggingface.co/Qwen/Qwen3.8-27B/blob/37561816e66b5b9153b1b64c10968c18c1e6f4a0/config.json"
+},
+"size": {
+"label": "27B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+},
+"model_group": "alibaba/qwen3.8-27b"
+},
+{
+"id": "inkling-2-small",
+"object": "model",
+"name": "Inkling 2 Small",
+"task": "Text Generation",
+"recommended": true,
+"tier": "recommended",
+"order": 2,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "inkling-2-small",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"reasoning",
+"vision"
+],
+"context_length": 1048576,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.3,
+"output": 1,
+"basis": "standard"
+},
+"description": "Inkling 2 Small is a multimodal Mixture-of-Experts model from Thinking Machines Lab with 594B total and 18B active parameters and up to 1M tokens of context. It accepts text and image inputs and generates text, with built-in reasoning and tool calling.",
+"model_name": "Inkling 2 Small",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"weights": {
+"available": true,
+"source_url": "https://github.com/anomalyco/models.dev/blob/ff1633ec55c3fc5af0c1bc61625488b875e73ab5/models/thinkingmachines/inkling-2-small.toml"
+},
+"license": {
+"name": "Apache-2.0",
+"url": "https://github.com/anomalyco/models.dev/blob/ff1633ec55c3fc5af0c1bc61625488b875e73ab5/models/thinkingmachines/inkling-2-small.toml",
+"source_url": "https://github.com/anomalyco/models.dev/blob/ff1633ec55c3fc5af0c1bc61625488b875e73ab5/models/thinkingmachines/inkling-2-small.toml"
+}
+},
+"model_group": "thinkingmachines/inkling-2-small"
+},
+{
+"id": "granite-4.0-h-micro",
+"object": "model",
+"name": "Granite 4.0 H Micro",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 27,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "granite-4.0-h-micro",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling"
+],
+"context_length": 131000,
+"registry_url": null,
+"description": "Granite 4.0 instruct models deliver strong performance across benchmarks, achieving industry-leading results in key agentic tasks like instruction following and function calling. These efficiencies make the models well-suited for a wide range of use cases like retrieval-augmented generation (RAG), multi-agent workflows, and edge deployments.",
+"model_name": "Granite 4.0 H Micro"
+},
+{
+"id": "llama-3.3-70b-instruct-fp8-fast",
+"object": "model",
+"name": "Llama 3.3 70B Instruct fp8 Fast",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 31,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "llama-3.3-70b-instruct-fp8-fast",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling"
+],
+"context_length": 24000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.293,
+"output": 2.253,
+"basis": "standard"
+},
+"description": "Llama 3.3 70B quantized to fp8 precision, optimized to be faster.",
+"model_name": "Llama 3.3 70B Instruct fp8 Fast",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "70B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "llama-4-scout-17b-16e-instruct",
+"object": "model",
+"name": "Llama 4 Scout 17B 16E Instruct",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 32,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "llama-4-scout-17b-16e-instruct",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"vision"
+],
+"context_length": 131000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.27,
+"output": 0.85,
+"basis": "standard"
+},
+"description": "Meta's Llama 4 Scout is a 17 billion parameter model with 16 experts that is natively multimodal. These models leverage a mixture-of-experts architecture to offer industry-leading performance in text and image understanding.",
+"model_name": "Llama 4 Scout 17B 16E Instruct",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "17B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "mistral-7b-instruct-v0.2-lora",
+"object": "model",
+"name": "Mistral 7B Instruct V0.2 LoRA",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 41,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "mistral-7b-instruct-v0.2-lora",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation"
+],
+"context_length": 15000,
+"registry_url": null,
+"description": "The Mistral-7B-Instruct-v0.2 Large Language Model (LLM) is an instruct fine-tuned version of the Mistral-7B-v0.2.",
+"model_name": "Mistral 7B Instruct V0.2 LoRA",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "7B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "mistral-small-3.1-24b-instruct",
+"object": "model",
+"name": "Mistral Small 3.1 24B Instruct",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 42,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "mistral-small-3.1-24b-instruct",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"vision"
+],
+"context_length": 128000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.351,
+"output": 0.555,
+"basis": "standard"
+},
+"description": "Building upon Mistral Small 3 (2501), Mistral Small 3.1 (2503) adds state-of-the-art vision understanding and enhances long context capabilities up to 128k tokens without compromising text performance. With 24 billion parameters, this model achieves top-tier capabilities in both text and vision tasks.",
+"model_name": "Mistral Small 3.1 24B Instruct",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "24B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "whisper",
+"object": "model",
+"name": "Whisper",
+"task": "Automatic Speech Recognition",
+"recommended": false,
+"tier": "advanced",
+"order": 57,
+"status": "active",
+"modality": "text",
+"provider": "workers-ai",
+"upstream_model": "whisper",
+"pricing_known": "catalog",
+"streaming": false,
+"sunset": null,
+"capabilities": [
+"automatic-speech-recognition"
+],
+"context_length": null,
+"registry_url": null,
+"description": "Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.",
+"model_name": "Whisper"
+},
+{
+"id": "v3.2",
+"object": "model",
+"name": "DeepSeek V3.2",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 54,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "v3.2",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 163840,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.62,
+"output": 1.85,
+"basis": "standard"
+},
+"description": "Hybrid-reasoning DeepSeek model with thinking and non-thinking modes, sparse attention, and tool-use",
+"model_name": "DeepSeek V3.2"
+},
+{
+"id": "minimax-m2",
+"object": "model",
+"name": "MiniMax-M2",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 35,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "minimax-m2",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 204608,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.3,
+"output": 1.2,
+"basis": "standard"
+},
+"description": "Efficient open MiniMax model built for coding agents and tool-heavy workflows",
+"model_name": "MiniMax-M2"
+},
+{
+"id": "minimax-m2.1",
+"object": "model",
+"name": "MiniMax-M2.1",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 36,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "minimax-m2.1",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 196608,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.3,
+"output": 1.2,
+"basis": "standard"
+},
+"description": "Earlier MiniMax agent model for practical coding and productivity tasks",
+"model_name": "MiniMax-M2.1"
+},
+{
+"id": "minimax-m2.5",
+"object": "model",
+"name": "MiniMax-M2.5",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 37,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "minimax-m2.5",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 196608,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.3,
+"output": 1.2,
+"basis": "standard"
+},
+"description": "Prior MiniMax coding model for agent workflows, office edits, and automation",
+"model_name": "MiniMax-M2.5"
+},
+{
+"id": "devstral-2-123b",
+"object": "model",
+"name": "Devstral 2 123B",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 14,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "devstral-2-123b",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output"
+],
+"context_length": 262144,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.4,
+"output": 2,
+"basis": "standard"
+},
+"description": "Mistral's coding-agent model for repository work, terminal tasks, and software fixes",
+"model_name": "Devstral 2 123B",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "123B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "ministral-3-14b-instruct",
+"object": "model",
+"name": "Ministral 14B 3.0",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 38,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "ministral-3-14b-instruct",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision",
+"function-calling",
+"structured-output"
+],
+"context_length": 128000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.2,
+"output": 0.2,
+"basis": "standard"
+},
+"description": "Open vision-language model for efficient local deployment, instruction following, and tool use",
+"model_name": "Ministral 14B 3.0",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "14B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "ministral-3-3b-instruct",
+"object": "model",
+"name": "Ministral 3 3B",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 39,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "ministral-3-3b-instruct",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision",
+"function-calling",
+"structured-output"
+],
+"context_length": 256000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.1,
+"output": 0.1,
+"basis": "standard"
+},
+"description": "Compact open vision-language model for edge deployment, instruction following, and tool use",
+"model_name": "Ministral 3 3B",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "3B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "ministral-3-8b-instruct",
+"object": "model",
+"name": "Ministral 3 8B",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 40,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "ministral-3-8b-instruct",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision",
+"function-calling",
+"structured-output"
+],
+"context_length": 128000,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.15,
+"output": 0.15,
+"basis": "standard"
+},
+"description": "Compact open vision-language model for edge deployment, instruction following, and tool use",
+"model_name": "Ministral 3 8B",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "8B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "mistral-large-3-675b-instruct",
+"object": "model",
+"name": "Mistral Large 3",
+"task": "Text Generation",
+"recommended": true,
+"tier": "recommended",
+"order": 6,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "mistral-large-3-675b-instruct",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision",
+"function-calling",
+"structured-output"
+],
+"context_length": 262144,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.5,
+"output": 1.5,
+"basis": "standard"
+},
+"description": "Mistral's largest general model for enterprise agents, coding, and multilingual reasoning",
+"model_name": "Mistral Large 3",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "675B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "nemotron-nano-12b-v2",
+"object": "model",
+"name": "NVIDIA Nemotron Nano 12B v2 VL BF16",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 43,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "nemotron-nano-12b-v2",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision",
+"function-calling",
+"structured-output"
+],
+"context_length": 131072,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.2,
+"output": 0.6,
+"basis": "standard"
+},
+"description": "Nemotron multimodal model for visual reasoning and agentic AI workflows",
+"model_name": "NVIDIA Nemotron Nano 12B v2 VL BF16",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "12B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "nemotron-nano-3-30b",
+"object": "model",
+"name": "NVIDIA Nemotron Nano 3 30B",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 44,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "nemotron-nano-3-30b",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 262144,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.06,
+"output": 0.24,
+"basis": "standard"
+},
+"description": "Small Nemotron 3 MoE for efficient coding, math, and long-context agents",
+"model_name": "NVIDIA Nemotron Nano 3 30B",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "30B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "nemotron-nano-9b-v2",
+"object": "model",
+"name": "NVIDIA Nemotron Nano 9B v2",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 45,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "nemotron-nano-9b-v2",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output"
+],
+"context_length": 131072,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.06,
+"output": 0.23,
+"basis": "standard"
+},
+"description": "Compact Nemotron model for efficient reasoning and deployable AI agents",
+"model_name": "NVIDIA Nemotron Nano 9B v2",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "9B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "nemotron-super-3-120b",
+"object": "model",
+"name": "NVIDIA Nemotron 3 Super 120B A12B",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 46,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "nemotron-super-3-120b",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"function-calling",
+"structured-output",
+"reasoning"
+],
+"context_length": 262144,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.15,
+"output": 0.65,
+"basis": "standard"
+},
+"description": "Nemotron middle tier for collaborative agents and high-volume reasoning workloads",
+"model_name": "NVIDIA Nemotron 3 Super 120B A12B",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "120B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+},
+{
+"id": "qwen3-vl-235b-a22b-instruct",
+"object": "model",
+"name": "Qwen3 VL 235B A22B Instruct",
+"task": "Text Generation",
+"recommended": false,
+"tier": "advanced",
+"order": 52,
+"status": "active",
+"modality": "text",
+"provider": "bedrock-mantle",
+"upstream_model": "qwen3-vl-235b-a22b-instruct",
+"pricing_known": "catalog",
+"streaming": true,
+"sunset": null,
+"capabilities": [
+"text-generation",
+"vision",
+"function-calling"
+],
+"context_length": 262144,
+"registry_url": null,
+"pricing": {
+"currency": "USD",
+"unit": "million_tokens",
+"input": 0.53,
+"output": 2.66,
+"basis": "standard"
+},
+"description": "Qwen3 VL 235B A22B Instruct for image understanding and text generation",
+"model_name": "Qwen3 VL 235B A22B Instruct",
+"specifications": {
+"checked_at": "2026-12-16T09:42:53.386Z",
+"size": {
+"label": "235B",
+"basis": "advertised",
+"source_url": "https://tools.ailab.gc.cuny.edu/v1/catalog"
+}
+}
+}
+]
+}
